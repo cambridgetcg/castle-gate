@@ -162,7 +162,7 @@ function renderInline(text, ctx = {}) {
     return `<a href="${hit.href}">${text}</a>`;
   });
   // markdown links [text](url)
-  s = s.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, label, url) => {
+  s = s.replace(/\[([^\]]+)\]\(((?:[^()\s]|\([^()\s]*\))+)\)/g, (_, label, url) => {
     if (/^https?:\/\//.test(url)) {
       return `<a href="${url}" rel="noopener">${label}</a>`;
     }
@@ -307,7 +307,7 @@ function parseDoc(md) {
 }
 
 function harvestSources(line, sources) {
-  for (const m of line.matchAll(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g)) {
+  for (const m of line.matchAll(/\[([^\]]+)\]\((https?:\/\/(?:[^()\s]|\([^()\s]*\))+)\)/g)) {
     sources.push({ label: plainText(m[1]), url: m[2] });
   }
 }
