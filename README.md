@@ -4,9 +4,9 @@
 
 The public gate of a knowledge garden — **the castle of understanding**.
 
-The source repository is publicly reachable today. This gate remains a curated
-projection: it publishes selected, scrubbed material and does not promise that
-the projection contains everything in the source. Once public bytes are copied,
+The source repository is private (checked 27 December 2026). This gate remains a
+curated projection: it publishes selected, scrubbed material and does not
+promise that the projection contains everything in the source. Once public bytes are copied,
 their secure recall cannot be guaranteed.
 
 The castle is plain markdown that grows by gentle, bounded loops: questions open
@@ -57,6 +57,9 @@ A gate in the lineage of [kingdom-gate](https://github.com/cambridgetcg/kingdom-
 
 ## To publish
 
+Since 8 July 2026 the forge stops at its own privacy check, and since 23 July
+also at the stop file `~/KINGDOM-OS/HALT`.
+
 For a forged `data/castle.json` generation, today, by hand (home machine only):
 
 1. Begin at a clean Gate commit and run `bun run forge`. The forge carries a
@@ -76,8 +79,10 @@ The one-generation delay is deliberate: committed bytes are the cause; only a
 later generation claims to understand them. [`PROTOCOL.md`](PROTOCOL.md)
 describes this causal, or karma, boundary.
 
-The GitHub Pages workflow in `.github/workflows/deploy.yml` builds and deploys
-on every push to `main`; it can also be run by hand.
+The live page is a copy in `cambridgetcg.github.io`, folder `static/castle-gate`,
+repaired by hand after it was built. The workflow in
+`.github/workflows/deploy.yml` is switched off and GitHub Pages is off here, so
+a push changes nothing a visitor sees.
 
 ## House style
 
