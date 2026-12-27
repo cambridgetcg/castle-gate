@@ -28,7 +28,7 @@ export default async function WordPage({
 }: {
   params: Promise<{ slug: string }>;
 }) {
-  const { slug } = await params;
+  const slug = decodeURIComponent((await params).slug);
   const castle = await loadCastle();
   const word = castle.words.find((w) => w.slug === slug);
   if (!word) notFound();
@@ -53,7 +53,12 @@ export default async function WordPage({
       <small>WORD · brick</small>
       <h1>{word.name}</h1>
 
-      <div dangerouslySetInnerHTML={{ __html: word.bodyHtml }} />
+      <div
+        dangerouslySetInnerHTML={{
+          // links in the texts start at "/"; the site itself lives under /castle-gate
+          __html: word.bodyHtml.replaceAll('href="/', 'href="/castle-gate/'),
+        }}
+      />
 
       {linkedWords.length > 0 || linkedRooms.length > 0 ? (
         <section>
