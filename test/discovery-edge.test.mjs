@@ -19,7 +19,6 @@ const RECEIPT =
   "https://raw.githubusercontent.com/cambridgetcg/castle-gate/" +
   "8d88d220ce5f9128331d92d8a0e7e7371099c807/" +
   "data/castle-manifest.json";
-const CAMBRIDGE = "https://cambridgetcg.com/api/v1/castle";
 const AGENTTOOL =
   "https://docs.agenttool.dev/CASTLE-OF-UNDERSTANDING.md";
 
@@ -33,7 +32,6 @@ test("llms.txt is a small, bounded map to the public Castle edges", () => {
     GEOMETRY_CONTRACT,
     GEOMETRY_SCHEMA,
     RECEIPT,
-    CAMBRIDGE,
     AGENTTOOL,
   ]) {
     assert.ok(llms.includes(link), `missing discovery link: ${link}`);

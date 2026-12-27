@@ -8,7 +8,6 @@
 - current: https://raw.githubusercontent.com/cambridgetcg/kingdom-meaning-practice/6d7c2e2c66bbfe67351f12355131c877c15f1362/public/lineage/folding-feedback/lineage.json
 - first historical: https://raw.githubusercontent.com/cambridgetcg/kingdom-meaning-practice/35773a6d19ebf263c3ed85ba1c33c359615e4273/public/lineage/folding-feedback/lineage.json
 - https://raw.githubusercontent.com/cambridgetcg/castle-gate/8d88d220ce5f9128331d92d8a0e7e7371099c807/data/castle-manifest.json
-- https://cambridgetcg.com/api/v1/castle
 - https://docs.agenttool.dev/CASTLE-OF-UNDERSTANDING.md
 
 ## Boundaries
