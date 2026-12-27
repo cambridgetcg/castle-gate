@@ -37,7 +37,8 @@ const projectionCorrection =
   "https://github.com/cambridgetcg/castle-gate/issues/new?title=Ritonavir%20projection%20correction";
 const structuredRights =
   "https://github.com/cambridgetcg/kingdom-meaning-practice/blob/main/RIGHTS.md";
-const castleRoomCommit = "5dfdc7ae88e4ba7f14a02140e61e0b3edb6882e8";
+const castleRoom =
+  "rooms/ritonavir-disappearing-polymorph.md in the Castle of Words (source kept private)";
 
 test("the public reading aid pins the reviewed source case", () => {
   assert.match(
@@ -126,8 +127,8 @@ test("the public projection names its hand, rights, and separate correction path
     assert.ok(page.includes(url), `page is missing ${url}`);
     assert.ok(provenance.includes(url), `provenance is missing ${url}`);
   }
-  assert.match(page, new RegExp(castleRoomCommit));
-  assert.match(provenance, new RegExp(castleRoomCommit));
+  assert.ok(page.includes("Castle interpretation source (source kept private)"));
+  assert.ok(provenance.includes(castleRoom), `provenance is missing ${castleRoom}`);
   assert.match(provenance, /Prepared by: Codex at Yu's direction/);
   assert.match(provenance, /Published: 2026-08-12/);
   assert.match(provenance, /Projection URL:/);

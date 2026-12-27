@@ -31,7 +31,7 @@ const firstHistoricalLineage =
 const correctionPath =
   "https://github.com/cambridgetcg/kingdom-meaning-practice/issues";
 const castleRoom =
-  "https://github.com/cambridgetcg/castle-of-words/blob/fddb76b36c02f583d61a75ec65bc5dc3036b3a96/rooms/same-shape-different-mechanism.md";
+  "rooms/same-shape-different-mechanism.md in the Castle of Words (source kept private)";
 const publicCase =
   "https://cambridgetcg.github.io/kingdom-meaning-practice/";
 
@@ -41,11 +41,12 @@ test("Gate links to the one folding-feedback lineage and its receipt", () => {
     immutableLineage,
     firstHistoricalLineage,
     correctionPath,
-    castleRoom,
   ]) {
     assert.ok(page.includes(url), `page is missing ${url}`);
     assert.ok(provenance.includes(url), `provenance is missing ${url}`);
   }
+  assert.ok(page.includes("Castle interpretation (source kept private)"));
+  assert.ok(provenance.includes(castleRoom), `provenance is missing ${castleRoom}`);
   for (const url of [
     publicCase,
     publicLineage,

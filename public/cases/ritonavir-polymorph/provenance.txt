@@ -17,7 +17,7 @@ Immutable JSON receipt: https://raw.githubusercontent.com/cambridgetcg/kingdom-m
 Factual correction path: https://github.com/cambridgetcg/kingdom-meaning-practice/issues
 
 Castle interpretation:
-https://github.com/cambridgetcg/castle-of-words/blob/5dfdc7ae88e4ba7f14a02140e61e0b3edb6882e8/rooms/ritonavir-disappearing-polymorph.md
+rooms/ritonavir-disappearing-polymorph.md in the Castle of Words (source kept private)
 
 Folding-feedback lineage:
 Public human view: https://cambridgetcg.github.io/kingdom-meaning-practice/lineage/folding-feedback/
@@ -30,7 +30,7 @@ Mechanism transferred: false
 Practice boundary: Check Meaning only; records no choice, performs no deed,
 and opens no action or report job.
 Correction path: https://github.com/cambridgetcg/kingdom-meaning-practice/issues
-Castle interpretation: https://github.com/cambridgetcg/castle-of-words/blob/fddb76b36c02f583d61a75ec65bc5dc3036b3a96/rooms/same-shape-different-mechanism.md
+Castle interpretation: rooms/same-shape-different-mechanism.md in the Castle of Words (source kept private)
 
 Visual:
 ritonavir-polymorph.svg

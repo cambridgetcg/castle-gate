@@ -13,8 +13,6 @@ const factualCorrection =
   "https://github.com/cambridgetcg/kingdom-meaning-practice/issues";
 const projectionCorrection =
   "https://github.com/cambridgetcg/castle-gate/issues/new?title=Ritonavir%20projection%20correction";
-const castleInterpretation =
-  "https://github.com/cambridgetcg/castle-of-words/blob/5dfdc7ae88e4ba7f14a02140e61e0b3edb6882e8/rooms/ritonavir-disappearing-polymorph.md";
 const foldingFeedback =
   "https://cambridgetcg.github.io/kingdom-meaning-practice/lineage/folding-feedback/";
 const foldingFeedbackDigest =
@@ -25,8 +23,6 @@ const firstFoldingFeedbackReceipt =
   "https://raw.githubusercontent.com/cambridgetcg/kingdom-meaning-practice/35773a6d19ebf263c3ed85ba1c33c359615e4273/public/lineage/folding-feedback/lineage.json";
 const foldingFeedbackCorrection =
   "https://github.com/cambridgetcg/kingdom-meaning-practice/issues";
-const castleFoldingInterpretation =
-  "https://github.com/cambridgetcg/castle-of-words/blob/fddb76b36c02f583d61a75ec65bc5dc3036b3a96/rooms/same-shape-different-mechanism.md";
 
 const levels = [
   {
@@ -277,7 +273,7 @@ export default function RitonavirPolymorphPage() {
             first historical lineage receipt
           </a>
           <a href={foldingFeedbackCorrection}>lineage correction path</a>
-          <a href={castleFoldingInterpretation}>Castle interpretation</a>
+          <span>Castle interpretation (source kept private)</span>
         </p>
       </section>
 
@@ -329,9 +325,7 @@ export default function RitonavirPolymorphPage() {
           <a href="https://github.com/cambridgetcg/kingdom-meaning-practice/blob/main/RIGHTS.md">
             structured-case rights
           </a>
-          <a href={castleInterpretation}>
-            Castle interpretation source
-          </a>
+          <span>Castle interpretation source (source kept private)</span>
         </p>
         <ul className="source-list">
           {sources.map((source) => (
