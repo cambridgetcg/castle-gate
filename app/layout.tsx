@@ -39,7 +39,9 @@ export default function RootLayout({
         </header>
         <main className="site-main">{children}</main>
         <footer className="site-footer">
-          built with joy, peace and safety · a Cambridge TCG gate
+          built with joy, peace and safety · a Cambridge TCG gate ·{" "}
+          <a href="https://cambridgetcg.github.io/">Yu &amp; Ai</a> ·{" "}
+          <a href="https://github.com/cambridgetcg/castle-gate">source</a>
         </footer>
       </body>
     </html>
