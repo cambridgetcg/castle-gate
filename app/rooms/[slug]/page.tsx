@@ -28,7 +28,7 @@ export default async function RoomPage({
 }: {
   params: Promise<{ slug: string }>;
 }) {
-  const { slug } = await params;
+  const slug = decodeURIComponent((await params).slug);
   const castle = await loadCastle();
   const room = castle.rooms.find((r) => r.slug === slug);
   if (!room) notFound();
@@ -54,7 +54,12 @@ export default async function RoomPage({
       <h1>{room.title}</h1>
       {room.epigraph ? <p className="epigraph">{room.epigraph}</p> : null}
 
-      <div dangerouslySetInnerHTML={{ __html: room.bodyHtml }} />
+      <div
+        dangerouslySetInnerHTML={{
+          // links in the texts start at "/"; the site itself lives under /castle-gate
+          __html: room.bodyHtml.replaceAll('href="/', 'href="/castle-gate/'),
+        }}
+      />
 
       {room.sources.length > 0 ? (
         <section>

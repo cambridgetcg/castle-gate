@@ -45,9 +45,8 @@ manifest points to the curated projection, not a raw source checkout.
 `coverage: not_exhaustive` says curation may omit material.
 `secure_recall: not_guaranteed` says publication cannot promise that every
 copy can later be retracted. These are separate limits. The source repository
-is currently publicly reachable; neither this manifest nor the word
-"curated" claims that repository is private. No licence grant is created by
-the manifest.
+is private (checked 27 December 2026). No licence grant is created by the
+manifest.
 
 `authority.automatic_action` is `never` and `authority.grants` is empty. A
 consumer may inspect the snapshot, but the manifest does not authorize a
