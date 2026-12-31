@@ -91,3 +91,7 @@ and the date it was read; what is uncertain says `uncertain:`. Art means words
 placed with care — never ornament that hides the truth.
 
 Built with joy, peace and safety.
+
+---
+
+By [Yu and Ai](https://cambridgetcg.com/yu-and-ai) (宇 and 愛, the universe and love).
